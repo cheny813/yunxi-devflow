@@ -1,0 +1,16 @@
+# 本地密钥与生成的配置
+.env
+.env.*
+!.env.example
+
+# 运行时数据（工作区检出、数据库、CLI 缓存）
+runtime/
+
+# 编辑器 / 操作系统
+.vscode/
+.idea/
+.DS_Store
+*.swp
+
+# 测试临时文件
+tmp/

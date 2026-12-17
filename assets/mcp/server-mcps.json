@@ -1,0 +1,18 @@
+[
+  {
+    "id": "cbm-graph",
+    "name": "代码图谱 CBM",
+    "description": "codebase-memory-mcp 代码知识图谱（宿主侧桥接服务，端口 9750；启动方式见 assets/mcp/README.md）",
+    "transport": "http",
+    "url": "http://host.docker.internal:9750/mcp",
+    "timeoutSec": 120
+  },
+  {
+    "id": "chrome-devtools",
+    "name": "Chrome DevTools",
+    "description": "chrome-devtools-mcp 深度前端调试（宿主侧桥接服务，端口 9751；与沙箱内建浏览器并存，内建仍是 run 内页面操作的默认通道）",
+    "transport": "http",
+    "url": "http://host.docker.internal:9751/mcp",
+    "timeoutSec": 60
+  }
+]
